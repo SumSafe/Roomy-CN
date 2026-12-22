@@ -222,7 +222,7 @@ details p { color: var(--muted); margin: 0 0 18px; }
 .doc p, .doc li { color: var(--muted); font-size: 17px; line-height: 1.7; }
 .doc li { margin: 6px 0; }
 .doc b, .doc strong { color: var(--text); }
-.doc a { color: var(--text); }
+.doc a:not(.btn) { color: var(--text); }
 .doc code { font: 500 14.5px/1.4 ui-monospace, Consolas, monospace; background: var(--panel-2); border: 1px solid var(--line); border-radius: 6px; padding: 2px 6px; color: var(--text); word-break: break-word; }
 .doc pre { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; overflow-x: auto; }
 .doc pre code { background: none; border: 0; padding: 0; }
