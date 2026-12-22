@@ -16,7 +16,7 @@ public sealed class CrashLogTests : IDisposable
         var text = File.ReadAllText(CrashLog.FilePath);
         Assert.Contains("startup", text);
         Assert.Contains("InvalidOperationException: boom", text);
-        Assert.Contains("Roomy ", text);
+        Assert.Contains("Roomy-CN ", text);
         Assert.Contains("language", text);
     }
 

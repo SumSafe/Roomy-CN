@@ -13,27 +13,27 @@ public sealed class DiskLabelTests
 
     [Fact]
     public void NamesDockerDisk() =>
-        Assert.Equal("Docker's disk. Manage it in Docker.",
+        Assert.Equal("Docker 的磁盘。请在 Docker 中管理。",
             DiskLabel.Describe(@"C:\Users\you\AppData\Local\Docker\wsl\disk\docker_data.vhdx", Wsl));
 
     [Fact]
     public void DockerDistroDisksBelongToDocker()
     {
-        // Without this, the distro row would win and call Docker's own disk "docker-desktop (WSL) disk".
-        Assert.Equal("Docker's disk. Manage it in Docker.",
+        // 否则发行版那一行会占上风，把 Docker 自己的磁盘说成 "docker-desktop (WSL) 磁盘"。
+        Assert.Equal("Docker 的磁盘。请在 Docker 中管理。",
             DiskLabel.Describe(@"C:\Users\you\AppData\Local\Docker\wsl\main\ext4.vhdx", Wsl));
-        Assert.Equal("Docker's disk. Manage it in Docker.",
+        Assert.Equal("Docker 的磁盘。请在 Docker 中管理。",
             DiskLabel.Describe(@"C:\Users\you\AppData\Local\Docker\wsl\disk\ext4.vhdx", Wsl));
     }
 
     [Fact]
     public void NamesWslDiskAfterItsDistro() =>
-        Assert.Equal("Ubuntu (WSL) disk",
+        Assert.Equal("Ubuntu（WSL）磁盘",
             DiskLabel.Describe(@"C:\Users\you\AppData\Local\wsl\{1eb9286e-1}\ext4.vhdx", Wsl));
 
     [Fact]
     public void NamesHyperVCheckpoint() =>
-        Assert.Equal("Hyper-V checkpoint. Remove it in Hyper-V Manager.",
+        Assert.Equal("Hyper-V 检查点。请在 Hyper-V 管理器中删除。",
             DiskLabel.Describe(@"C:\ProgramData\Microsoft\Windows\Hyper-V\Virtual Hard Disks\Win11_ABC.avhdx", Wsl));
 
     [Fact]

@@ -62,10 +62,10 @@ public sealed class FormatTests : IDisposable
     [Fact]
     public void AgeDetailsReadAsOneSentence()
     {
-        // Format.Ago already ends in "ago", so the templates it is dropped into must not say "for" first.
+        // Roomy-CN 默认中文：Format.Ago 已经以"前"结尾，套用的模板不应再重复"自/于"。
         var now = DateTime.Now;
-        Assert.Equal("Last used 8 months ago", Loc.Format("UntouchedFor", Format.Ago(now - TimeSpan.FromDays(250))));
-        Assert.Equal("In Roaming · last changed a year ago",
+        Assert.Equal("自 8 个月前 起未变过", Loc.Format("UntouchedFor", Format.Ago(now - TimeSpan.FromDays(250))));
+        Assert.Equal("位于 Roaming · 一年前未改动",
             Loc.Format("LeftoverDetail", "Roaming", Format.Ago(now - TimeSpan.FromDays(400))));
     }
 
