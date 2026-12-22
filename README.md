@@ -10,11 +10,12 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/SumSafe/Roomy-CN/releases/latest"><img alt="下载" src="https://img.shields.io/github/v/release/SumSafe/Roomy-CN?label=下载&color=f4f4f5&labelColor=18181b"></a>
-  <a href="https://github.com/SumSafe/Roomy-CN/releases"><img alt="下载量" src="https://img.shields.io/github/downloads/SumSafe/Roomy-CN/total?color=f4f4f5&labelColor=18181b"></a>
-  <a href="https://github.com/SumSafe/Roomy-CN/stargazers"><img alt="Star" src="https://img.shields.io/github/stars/SumSafe/Roomy-CN?style=flat&color=f4f4f5&labelColor=18181b"></a>
-  <img alt="Windows 10 和 11" src="https://img.shields.io/badge/Windows-10%20%7C%2011-f4f4f5?labelColor=18181b">
-  <img alt="许可证 MIT" src="https://img.shields.io/badge/license-MIT-f4f4f5?labelColor=18181b">
+  <a href="https://github.com/SumSafe/Roomy-CN/releases/latest"><img alt="下载 v0.1.9" src="site/assets/badges/release.svg"></a>
+  <a href="https://github.com/SumSafe/Roomy-CN/releases"><img alt="下载量" src="site/assets/badges/downloads.svg"></a>
+  <a href="https://github.com/SumSafe/Roomy-CN/stargazers"><img alt="Star" src="site/assets/badges/stars.svg"></a>
+  <img alt="Windows 10 和 11" src="site/assets/badges/windows.svg">
+  <img alt="许可证 MIT" src="site/assets/badges/license.svg">
+  <a href="https://github.com/SumSafe/Roomy-CN"><img alt="官网 GitHub" src="site/assets/badges/site.svg"></a>
 </p>
 
 <p align="center">
