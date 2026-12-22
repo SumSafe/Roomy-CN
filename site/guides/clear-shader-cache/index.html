@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>如何清理 NVIDIA、AMD 和 DirectX 着色器缓存（安全吗？）</title>
+  <meta name="description" content="着色器缓存是什么、能不能安全删除，以及如何清理 Windows 上的 NVIDIA、AMD、DirectX 和 Steam 着色器缓存，腾出好几个 GB。">
+  <link rel="canonical" href="https://github.com/SumSafe/Roomy-CN/guides/clear-shader-cache/">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#111113">
+  <link rel="icon" href="../../favicon.ico" sizes="any">
+  <link rel="icon" href="../../assets/logo.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Roomy-CN">
+  <meta property="og:title" content="如何清理 NVIDIA、AMD 和 DirectX 着色器缓存（安全吗？）">
+  <meta property="og:description" content="着色器缓存是什么、能不能安全删除，以及如何清理 Windows 上的 NVIDIA、AMD、DirectX 和 Steam 着色器缓存，腾出好几个 GB。">
+  <meta property="og:url" content="https://github.com/SumSafe/Roomy-CN/guides/clear-shader-cache/">
+  <meta property="og:image" content="https://github.com/SumSafe/Roomy-CN/assets/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../styles.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"如何清理 NVIDIA、AMD 和 DirectX 着色器缓存（安全吗？）","description":"着色器缓存是什么、能不能安全删除，以及如何清理 Windows 上的 NVIDIA、AMD、DirectX 和 Steam 着色器缓存，腾出好几个 GB。","url":"https://github.com/SumSafe/Roomy-CN/guides/clear-shader-cache/","mainEntityOfPage":"https://github.com/SumSafe/Roomy-CN/guides/clear-shader-cache/","datePublished":"2026-11-12","dateModified":"2026-11-12","image":"https://github.com/SumSafe/Roomy-CN/assets/og.png","author":{"@type":"Organization","name":"krezio","url":"https://github.com/SumSafe"},"publisher":{"@type":"Organization","name":"krezio","logo":{"@type":"ImageObject","url":"https://github.com/SumSafe/Roomy-CN/assets/icon-512.png"}}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Roomy","item":"https://github.com/SumSafe/Roomy-CN/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://github.com/SumSafe/Roomy-CN/guides/"},{"@type":"ListItem","position":3,"name":"How to clear the shader cache (NVIDIA, AMD, DirectX)","item":"https://github.com/SumSafe/Roomy-CN/guides/clear-shader-cache/"}]}]}</script>
+</head>
+<body>
+  <header class="nav-wrap">
+    <nav class="nav" aria-label="主导航">
+      <a class="brand" href="../../"><img src="../../assets/logo.svg" alt="" width="24" height="24"><span>Roomy-CN</span></a>
+      <div class="nav-links">
+        <a href="../../#try">在线体验</a>
+        <a href="../../#finds">能清理什么</a>
+        <a href="../../guides/">使用指南</a>
+      </div>
+      <a class="btn btn-light btn-sm" href="../../#download">下载</a>
+    </nav>
+  </header>
+
+  <main class="doc">
+    <nav class="crumbs" aria-label="面包屑导航"><a href="../../">Roomy</a> › <a href="../">使用指南</a></nav>
+    <article>
+      <h1>如何清理 NVIDIA、AMD 和 DirectX 着色器缓存（安全吗？）</h1>
+      <p class="meta">更新于 2026 年 11 月 · 约 4 分钟阅读</p>
+      <div class="tldr"><span class="label">简而言之</span><p>清理是安全的。游戏会自动重建着色器；之后首次启动各游戏时可能有点卡顿。清理能腾出好几个 GB，还能解决驱动更新后的一些画面问题。</p></div>
+
+<p>每次运行游戏时，显卡驱动都会编译<b>着色器</b>——负责绘制光照、阴影和特效的小程序——并把它们保存下来，让下次启动更快。这些保存下来的集合就是着色器缓存，可能长到好几个 GB，装了很多游戏时甚至超过 10 GB。</p>
+
+<h2>删除着色器缓存安全吗？</h2>
+<p>安全。不会永久丢失任何东西。代价是每款游戏下次玩时会重建着色器，可能加载更久或头几分钟有点卡顿。清理也是解决驱动更新后闪烁或崩溃的常见办法。</p>
+
+<h2>DirectX 着色器缓存（所有显卡）</h2>
+<p>打开<b>设置 → 系统 → 存储 → 临时文件</b>，勾选 <b>DirectX 着色器缓存</b>，点击<b>删除文件</b>。这些文件位于 <code>%LOCALAPPDATA%\D3DSCache</code>。</p>
+
+<h2>NVIDIA 着色器缓存</h2>
+<ol>
+  <li>关闭所有游戏。</li>
+  <li>按 <kbd>Win</kbd> + <kbd>R</kbd>，输入 <code>%LOCALAPPDATA%\NVIDIA</code>，然后按 <kbd>Enter</kbd>。</li>
+  <li>打开 <code>DXCache</code> 和 <code>GLCache</code>，删除里面的内容。跳过正在使用的文件。</li>
+</ol>
+<p>你也可以在 <b>NVIDIA 控制面板 → 管理 3D 设置 → 着色器缓存大小</b> 中限制它的大小。</p>
+
+<h2>AMD 着色器缓存</h2>
+<p>打开 <b>AMD Software: Adrenalin Edition → 游戏 → 图形</b>，打开<b>高级</b>，点击<b>重置着色器缓存</b>旁的<b>执行重置</b>。文件位于 <code>%LOCALAPPDATA%\AMD\DxCache</code> 和 <code>DxcCache</code>。</p>
+
+<h2>Steam 的着色器预缓存</h2>
+<p>Steam 在每个游戏库文件夹的 <code>steamapps\shadercache</code> 里保存自己的逐游戏着色器缓存。可以安全删除；Steam 会重新下载或重建。你可以在 <b>Steam → 设置 → 下载 → 着色器预缓存</b> 中关闭该功能，但通常值得保留。</p>
+
+    </article>
+
+    <aside class="cta-box">
+      <img src="../../assets/logo.svg" alt="" width="52" height="52">
+      <div>
+        <h2>或者让 Roomy-CN 一键搞定</h2>
+        <p>Roomy-CN 会帮你找出所有这些内容，用大白话解释每一项，并且只清理安全的部分。免费支持 Windows 11 和 10，无广告、无账号。</p>
+      </div>
+      <a class="btn btn-light" href="https://github.com/SumSafe/Roomy-CN/releases/latest/download/Roomy-CN-Setup.exe">免费下载 Roomy-CN</a>
+    </aside>
+    <h2>更多指南</h2>
+    <ul class="related">
+      <li><a href="../c-drive-full/">C 盘满了？8 种安全释放空间的方法</a></li>
+      <li><a href="../delete-temp-files/">如何安全删除临时文件</a></li>
+      <li><a href="../delete-windows-old/">可以删除 Windows.old 吗？</a></li>
+      <li><a href="../windows-update-files/">删除 Windows 更新文件安全吗？</a></li>
+    </ul>
+  </main>
+
+  <footer class="footer">
+    <span class="brand"><img src="../../assets/logo.svg" alt="" width="18" height="18"><span>Roomy-CN</span></span>
+    <span>由 <a href="https://github.com/SumSafe">SumSafe</a> 汉化维护 · <a href="https://github.com/SumSafe/Roomy-CN" target="_blank" rel="noopener">GitHub</a> · <a href="https://github.com/SumSafe/Roomy-CN">赞助</a> · <a href="../../guides/">使用指南</a> · <a href="../../privacy.html">隐私政策</a></span>
+  </footer>
+  <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "595ddd43099c44e98b23cda95087c4b7"}'></script>
+</body>
+</html>

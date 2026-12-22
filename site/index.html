@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Roomy-CN：免费的 Windows 磁盘清理工具，轻松释放空间</title>
+  <meta name="description" content="C 盘满了？Roomy-CN 是免费、安全的 Windows 磁盘清理工具，用大白话告诉你什么在占用空间，一键清理垃圾文件。无广告。">
+  <link rel="canonical" href="https://github.com/SumSafe/Roomy-CN">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#111113">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Roomy-CN">
+  <meta property="og:title" content="Roomy-CN：C 盘满了？该清理了。">
+  <meta property="og:description" content="免费 Windows 磁盘清理工具，用大白话告诉你什么在占用空间，一键安全清理。">
+  <meta property="og:image" content="assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Roomy-CN：我刚刚释放了 26.2 GB 空间">
+  <meta property="og:url" content="https://github.com/SumSafe/Roomy-CN">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Roomy-CN：免费的 Windows 磁盘清理工具">
+  <meta name="twitter:description" content="用大白话告诉你什么在占用空间，一键安全清理。">
+  <meta name="twitter:image" content="assets/og.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://github.com/SumSafe/Roomy-CN#app",
+        "name": "Roomy-CN",
+        "alternateName": "Roomy-CN 磁盘清理",
+        "description": "免费的 Windows 磁盘清理工具，用大白话告诉你什么在占用空间，安全清理 Windows 更新残留、临时文件以及应用、浏览器和显卡着色器缓存。",
+        "applicationCategory": "UtilitiesApplication",
+        "applicationSubCategory": "磁盘清理",
+        "operatingSystem": "Windows 11, Windows 10",
+        "softwareVersion": "0.1.9",
+        "url": "https://github.com/SumSafe/Roomy-CN",
+        "downloadUrl": "https://github.com/SumSafe/Roomy-CN/releases/latest/download/Roomy-CN-Setup.exe",
+        "image": "assets/icon-512.png",
+        "screenshot": [
+          "assets/shots/03-results.png",
+          "assets/shots/05-space-map.png",
+          "assets/shots/07-done.png"
+        ],
+        "isAccessibleForFree": true,
+        "license": "https://opensource.org/licenses/MIT",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "CNY" },
+        "author": { "@id": "https://github.com/SumSafe/Roomy-CN#sumsafe" },
+        "sameAs": ["https://github.com/SumSafe/Roomy-CN"]
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://github.com/SumSafe/Roomy-CN#sumsafe",
+        "name": "SumSafe",
+        "url": "https://github.com/SumSafe",
+        "logo": "assets/icon-512.png",
+        "sameAs": ["https://github.com/SumSafe"]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://github.com/SumSafe/Roomy-CN#site",
+        "url": "https://github.com/SumSafe/Roomy-CN",
+        "name": "Roomy-CN",
+        "publisher": { "@id": "https://github.com/SumSafe/Roomy-CN#sumsafe" }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          { "@type": "Question", "name": "Roomy-CN 真的免费吗？", "acceptedAnswer": { "@type": "Answer", "text": "是的。无试用、无专业版、无广告。Roomy-CN 基于 MIT 许可证开源。" } },
+          { "@type": "Question", "name": "Roomy-CN 会删除我的文件吗？", "acceptedAnswer": { "@type": "Answer", "text": "不会。Roomy-CN 只检查已知的缓存和临时目录，文档、桌面、图片、视频和音乐文件夹在代码中被硬性屏蔽。下载目录只做建议且默认不勾选，删除前需要你确认。" } },
+          { "@type": "Question", "name": "为什么要以管理员身份重启？", "acceptedAnswer": { "@type": "Answer", "text": "Windows 会锁定自己的更新残留文件。Roomy-CN 无需管理员权限也能工作，只是无法清理那些被锁定的内容。" } },
+          { "@type": "Question", "name": "Roomy-CN 会发送数据吗？", "acceptedAnswer": { "@type": "Answer", "text": "不会。Roomy-CN 无账号、无统计、无遥测。唯一的联网行为是启动时向 GitHub 请求一次最新版本号，可在设置中关闭。" } },
+          { "@type": "Question", "name": "在哪里可以安全下载 Roomy-CN？", "acceptedAnswer": { "@type": "Answer", "text": "仅从 GitHub 仓库 github.com/SumSafe/Roomy-CN 下载。如果任何视频、博客或下载站在其他地址提供 Roomy-CN，请不要运行那个文件：被篡改的清理器可能造成真实损害。" } }
+        ]
+      }
+    ]
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="nav-wrap">
+    <nav class="nav" aria-label="主导航">
+      <a class="brand" href="#top"><img src="assets/logo.svg" alt="" width="24" height="24"><span>Roomy-CN</span></a>
+      <div class="nav-links">
+        <a href="#try">在线体验</a>
+        <a href="#finds">能清理什么</a>
+        <a href="#safety">安全</a>
+        <a href="#faq">常见问题</a>
+        <a href="guides/">使用指南</a>
+      </div>
+      <div class="nav-cta">
+        <a class="btn btn-dark btn-sm star-btn" href="https://github.com/SumSafe/Roomy-CN" target="_blank" rel="noopener" aria-label="在 GitHub 上给 Roomy-CN 点 Star"><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="currentColor" d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"/></svg><span>Star</span><b class="star-count" hidden></b></a>
+        <a class="btn btn-light btn-sm" href="#download">下载</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <h1>C 盘满了？<br>该清理了。</h1>
+      <p class="lede">Roomy-CN 用大白话告诉你是什么占满了空间，一键安全清理。免费、离线、不会向你推销任何东西的 Windows 磁盘清理工具。</p>
+      <div class="ctas" id="download">
+        <a class="btn btn-light" href="https://github.com/SumSafe/Roomy-CN/releases/latest/download/Roomy-CN-Setup.exe">
+          <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M3 5.5 10.5 4.4v7.1H3zM11.5 4.3 21 3v8.5h-9.5zM3 12.5h7.5v7.1L3 18.5zM11.5 12.5H21V21l-9.5-1.3z"/></svg>
+          下载 Windows 版 <span class="free-tag">免费</span>
+        </a>
+        <a class="btn btn-dark star-btn" href="https://github.com/SumSafe/Roomy-CN" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="currentColor" d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"/></svg><span>在 GitHub 上 Star</span><b class="star-count" hidden></b></a>
+      </div>
+      <p class="fine">支持 Windows 10 和 11 · 默认简体中文 · 可离线使用 · 开源</p>
+
+      <figure class="video-frame">
+        <video id="demoVideo" src="assets/video/roomy-demo.mp4" poster="assets/video/poster.jpg"
+               autoplay muted loop playsinline preload="metadata" width="1860" height="1170"
+               aria-label="Roomy-CN 扫描电脑、展示空间地图并释放 32.5 GB 空间"></video>
+        <button class="video-toggle" id="videoToggle" aria-label="暂停视频">
+          <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path class="i-pause" fill="currentColor" d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/><path class="i-play" fill="currentColor" d="M8 5l11 7-11 7z"/></svg>
+        </button>
+      </figure>
+      <p class="caption">真实软件录制，使用演示数据，未经剪辑。</p>
+    </section>
+
+    <!-- TRY IT -->
+    <section class="section" id="try">
+      <div class="head">
+        <h2>在这里体验。</h2>
+        <p>勾选想清理的内容，点击清理，看看进度条。</p>
+      </div>
+
+      <div class="try">
+        <div class="try-drive">
+          <div class="row">
+            <span class="drive-name">
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="3" y="8" width="18" height="8" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="17" cy="12" r="1" fill="currentColor"/></svg>
+              本地磁盘 (C:)
+            </span>
+            <span class="status" id="tStatus">即将装满</span>
+          </div>
+          <div class="free"><b id="tFree">9.6 GB</b> 可用 / 共 238 GB</div>
+          <div class="meter"><span id="tBar"></span></div>
+          <div class="row small"><span id="tUsed">已用 228 GB</span><span id="tPct">已用 96%</span></div>
+        </div>
+
+        <ul class="try-list" id="tList">
+          <li><label><input type="checkbox" data-gb="8.6" checked><i></i><span class="t">Windows 更新残留<small>Windows 已安装却保留的更新文件</small></span><b>8.6 GB</b><em class="safe">安全</em></label></li>
+          <li><label><input type="checkbox" data-gb="5.2" checked><i></i><span class="t">应用缓存<small>Discord、VS Code、Slack、npm…</small></span><b>5.2 GB</b><em class="safe">安全</em></label></li>
+          <li><label><input type="checkbox" data-gb="4.6" checked><i></i><span class="t">临时文件<small>仅超过一天的文件</small></span><b>4.6 GB</b><em class="safe">安全</em></label></li>
+          <li><label><input type="checkbox" data-gb="3.2" checked><i></i><span class="t">回收站<small>你已经删除的内容</small></span><b>3.2 GB</b><em class="safe">安全</em></label></li>
+          <li><label><input type="checkbox" data-gb="3.2" checked><i></i><span class="t">浏览器缓存<small>登录状态不受影响</small></span><b>3.2 GB</b><em class="safe">安全</em></label></li>
+          <li><label><input type="checkbox" data-gb="6.2"><i></i><span class="t">图形着色器缓存<small>游戏下次启动会重建</small></span><b>6.2 GB</b><em class="safe">安全</em></label></li>
+          <li><label><input type="checkbox" data-gb="19.6"><i></i><span class="t">大体积旧下载<small>数月未动的 ISO 和视频</small></span><b>19.6 GB</b><em class="call">由你决定</em></label></li>
+        </ul>
+
+        <div class="try-foot">
+          <div><small>已选择</small><b id="tSel">24.8 GB</b></div>
+          <div class="try-actions">
+            <button class="link" id="tReset" hidden>重置</button>
+            <button class="btn btn-light" id="tClean">清理 24.8 GB</button>
+          </div>
+        </div>
+        <p class="try-done" id="tDone" hidden>你刚刚释放了 <b id="tFreed">0 GB</b>。这就是整个软件：无账号、无推销。</p>
+      </div>
+    </section>
+
+    <!-- FINDS -->
+    <section class="section" id="finds">
+      <div class="head">
+        <h2>知道垃圾藏在哪。</h2>
+        <p>在一台普通电脑上，这往往是你不知道能找回的 10–40 GB。</p>
+      </div>
+      <div class="grid">
+        <article class="card"><h3>Windows 更新残留</h3><p>Windows 为"以防万一"保留的已安装更新文件。通常是最大的单项收获。</p></article>
+        <article class="card"><h3>应用和浏览器缓存</h3><p>Chrome、Edge、Discord、Spotify、VS Code、Steam、Epic、Battle.net、EA 等。它们会自行重建所需内容，你也不会掉登录。</p></article>
+        <article class="card"><h3>休眠文件</h3><p>和内存一样大的隐藏文件，通常有 6–16 GB。一键关闭休眠，随时可以再打开。</p></article>
+        <article class="card"><h3>显卡着色器缓存</h3><p>NVIDIA、AMD、Intel 和 DirectX 的缓存，不知不觉就长到好几个 GB。</p></article>
+        <article class="card"><h3>被遗忘的游戏</h3><p>读取你的 Steam 库，找出那个三月之后再没打开过的 70 GB 游戏。通过 Steam 卸载。</p></article>
+        <article class="card"><h3>旧安装包和下载文件</h3><p>那个只运行过一次的 300 MB setup.exe。默认不勾选，完全由你决定。</p></article>
+      </div>
+
+      <div class="split">
+        <div>
+          <h3 class="split-title">空间地图</h3>
+          <p class="split-text">不知道"其他"是什么？逐级点进任意磁盘文件夹，一眼看出电脑上最大的单个文件。</p>
+        </div>
+        <img src="assets/shots/05-space-map.png" alt="Roomy-CN 空间地图，按大小展示文件夹和最大文件" width="1600" height="1032" loading="lazy" decoding="async">
+      </div>
+    </section>
+
+    <!-- SAFETY -->
+    <section class="section" id="safety">
+      <div class="head">
+        <h2>刻意做得"无聊"。</h2>
+        <p>大多数"电脑清理工具"都有吓人的理由。Roomy-CN 只检查已知的垃圾目录，动手前把一切讲清楚。</p>
+      </div>
+      <ul class="checks">
+        <li><b>你的文件不可触碰。</b>文档、桌面、图片、视频和音乐文件夹在代码中被硬性屏蔽。</li>
+        <li><b>不点击就不会有动作。</b>扫描只读。"由你决定"的项目默认不勾选，并再次确认。想要安全网？可以把它们移入回收站。</li>
+        <li><b>正在使用的文件会被跳过。</b>如果某个应用正在使用文件，Roomy-CN 不会动它，除非该应用已标记允许删除。</li>
+        <li><b>该用 Windows 和 Steam 的地方就用它们。</b>旧的 Windows 备份和游戏都通过各自的卸载程序处理。</li>
+        <li><b>你的任何信息都不会离开电脑。</b>无上传、无追踪、无账号。每一行代码都在 GitHub 上。</li>
+      </ul>
+    </section>
+
+    <!-- SHARE -->
+    <section class="section split share">
+      <div>
+        <h3 class="split-title">晒一晒成果。</h3>
+        <p class="split-text">清理完成后，Roomy-CN 会生成一张前后对比卡片，可以直接贴到聊天群里。</p>
+      </div>
+      <img src="assets/shots/08-share-card.png" alt="分享卡片：我刚刚在 C 盘释放了 26.2 GB" width="1600" height="840" loading="lazy" decoding="async">
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <div class="head"><h2>常见问题</h2></div>
+      <div class="faq">
+        <details><summary>真的免费吗？</summary><p>是的。无试用、无"专业版"、无广告。基于 MIT 许可证开源。</p></details>
+        <details><summary>会删除我的文件吗？</summary><p>不会。Roomy-CN 只检查已知的缓存和临时目录，你的个人文件夹在代码中被屏蔽。下载目录只做建议且默认不勾选，删除前需要你确认。</p></details>
+        <details><summary>为什么要以管理员身份重启？</summary><p>Windows 会锁定自己的更新残留文件。Roomy-CN 无需管理员权限也能正常工作，只是无法清理那些内容。</p></details>
+        <details><summary>会向外发送什么吗？</summary><p>不会。Roomy-CN 无遥测、无账号。唯一的联网行为是启动时向 GitHub 请求一次最新版本号。不会发送你电脑的任何信息，可在设置中关闭。</p></details>
+        <details><summary>在哪里可以安全下载？</summary><p>仅从 <a href="https://github.com/SumSafe/Roomy-CN/releases/latest">GitHub 仓库</a>下载。如果任何视频、博客或下载站在其他地址提供 Roomy-CN，请不要运行那个文件：被篡改的清理器可能造成真实损害。</p></details>
+        <details><summary>支持 Mac 或 Linux 吗？</summary><p>暂不支持。Roomy-CN 专为 Windows 10 和 11 打造。</p></details>
+      </div>
+    </section>
+
+    <section class="end">
+      <img src="assets/logo.svg" alt="" width="56" height="56">
+      <h2>把空间拿回来。</h2>
+      <div class="ctas">
+        <a class="btn btn-light" href="https://github.com/SumSafe/Roomy-CN/releases/latest/download/Roomy-CN-Setup.exe">下载 Windows 版</a>
+        <a class="btn btn-dark star-btn" href="https://github.com/SumSafe/Roomy-CN" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="currentColor" d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"/></svg><span>在 GitHub 上 Star</span><b class="star-count" hidden></b></a>
+      </div>
+      <p class="fine">开源项目。如果 Roomy-CN 帮到了你，点个 Star 让更多人找到它。</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span class="brand"><img src="assets/logo.svg" alt="" width="18" height="18"><span>Roomy-CN</span></span>
+    <span>由 <a href="https://github.com/SumSafe">SumSafe</a> 汉化维护 · <a href="https://github.com/SumSafe/Roomy-CN" target="_blank" rel="noopener">GitHub</a> · <a href="guides/">使用指南</a> · <a href="privacy.html">隐私政策</a> · MIT</span>
+  </footer>
+
+  <script src="main.js" defer></script>
+</body>
+</html>

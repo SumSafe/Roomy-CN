@@ -1,0 +1,31 @@
+name: 建议清理项
+description: 建议 Roomy-CN 新增识别的缓存或垃圾目录
+labels: [enhancement]
+body:
+  - type: input
+    id: app
+    attributes:
+      label: 应用或功能
+      placeholder: "例如 Spotify、Adobe Premiere、Epic 游戏启动器"
+    validations:
+      required: true
+  - type: input
+    id: path
+    attributes:
+      label: 文件夹位置
+      description: 尽量用环境变量代替你的用户名。
+      placeholder: "%LOCALAPPDATA%\Example\Cache"
+    validations:
+      required: true
+  - type: textarea
+    id: safe
+    attributes:
+      label: 为什么可以安全删除？
+      description: 应用会自动重建吗？会不会丢失任何内容（下载、设置、登录状态）？
+    validations:
+      required: true
+  - type: input
+    id: size
+    attributes:
+      label: 典型大小
+      placeholder: "例如 2–5 GB"
