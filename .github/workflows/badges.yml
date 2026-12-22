@@ -1,0 +1,40 @@
+name: 动态徽章
+
+# 每 10 分钟从 GitHub API 拉取真实数据更新 README 徽章；
+# 收到 Star 时立即刷新一次。数据没变化时不会提交。
+on:
+  schedule:
+    - cron: '*/10 * * * *'
+  watch:
+    types: [started]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  badges:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: 生成徽章
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python tools/badges.py
+
+      - name: 提交变更
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/assets/badges
+          if git diff --cached --quiet; then
+            echo "徽章数据没有变化，跳过提交"
+          else
+            git commit -m "chore: 自动更新徽章数据 [skip ci]"
+            git push
+          fi
